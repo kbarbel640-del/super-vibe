@@ -45,7 +45,7 @@
     "domhandler": "^5.0.3",
     "go-try": "^3.0.2",
     "htmlparser2": "^10.0.0",
-    "js-yaml": "^4.1.0",
+    "js-yaml": "^4.3.2",
     "marked": "^16.3.0",
     "picocolors": "^1.1.1",
     "pretty-ms": "^9.3.0",
